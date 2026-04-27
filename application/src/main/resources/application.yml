@@ -1,0 +1,11 @@
+server:
+  port: 9008   # Client runs on port 9008
+
+spring:
+  application:
+    name: application   # must match the config file prefix in your repo
+  profiles:
+    active: prod        # switch between dev or prod
+  config:
+    import: "configserver:http://localhost:8888"  # Config Server URL
+
